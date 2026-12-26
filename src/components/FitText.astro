@@ -1,0 +1,10 @@
+---
+// one-line display text that fills the full width of its parent, sized at build time
+import { fitSize } from "../lib/fit.js";
+
+const { text, as: Tag = "span", class: className = "", ...rest } = Astro.props;
+---
+
+<span class="fit-box">
+  <Tag class:list={["block whitespace-nowrap", className]} style={`font-size: ${fitSize(text)}`} {...rest}>{text}</Tag>
+</span>

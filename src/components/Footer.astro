@@ -1,6 +1,7 @@
 ---
 // footer: bracket links, tagline and full-width wordmark
 import { getMembers } from "../lib/data.js";
+import FitText from "./FitText.astro";
 
 const { sections = [] } = Astro.props;
 const members = await getMembers();
@@ -20,7 +21,7 @@ const links = [
     <p class="label text-inv-muted lg:text-[13px]">Two cousins. Two setups.</p>
   </div>
 
-  <p data-fit class="display mt-7 whitespace-nowrap text-[17vw] lg:mt-12" aria-hidden="true">Titan Megazord</p>
+  <FitText as="p" text="Titan Megazord" class="display mt-7 lg:mt-12" aria-hidden="true" />
 
   <div class="label mt-6 flex justify-between text-inv-muted lg:mt-12">
     <span>© {new Date().getFullYear()} Titan Megazord</span>

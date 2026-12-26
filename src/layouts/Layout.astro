@@ -49,7 +49,6 @@ const ogUrl = new URL(ogImage, Astro.site);
       // always open pages at the top, the pinned scroll effects break on a restored position
       if ("scrollRestoration" in history) history.scrollRestoration = "manual";
     </script>
-    <noscript><style>[data-fit] { visibility: visible !important; }</style></noscript>
   </head>
   <body class="bg-bg text-fg antialiased">
     <slot />
@@ -57,7 +56,6 @@ const ogUrl = new URL(ogImage, Astro.site);
     <script>
       import "../scripts/theme.js";
       import "../scripts/menu.js";
-      import "../scripts/fit.js";
       import "../scripts/marus.js";
     </script>
   </body>

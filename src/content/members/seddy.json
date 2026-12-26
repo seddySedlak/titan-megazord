@@ -155,10 +155,10 @@
         },
         {
           "type": "Power supply",
-          "name": "Seasonic Focus Plus 550",
-          "price": 2099,
-          "image": "seddy/previous-pc-07-seasonic-focus-plus-550.webp",
-          "link": "https://www.alza.cz/seasonic-focus-plus-550-gold-d5041954.htm"
+          "name": "MSI MAG A550BN",
+          "price": 1419,
+          "image": "seddy/previous-pc-07-msi-mag-a550bn.webp",
+          "link": "https://www.alza.cz/msi-mag-a550bn-d6883880.htm"
         },
         {
           "type": "CPU cooler",
@@ -197,10 +197,10 @@
         },
         {
           "type": "Keyboard",
-          "name": "Razer Ornata V2",
-          "price": 2560,
-          "image": "seddy/accessories-03-razer-ornata-v2.webp",
-          "link": "https://www.alza.cz/razer-ornata-v2-d6104407.htm"
+          "name": "NuPhy Halo96 V2 Obsidian Black / Raspberry",
+          "price": 2162,
+          "image": "seddy/accessories-03-nuphy-halo96-v2.webp",
+          "link": "https://nuphy.com/products/halo96-v2-qmk-via-wireless-custom-mechanical-keyboard?variant=43556103028845"
         },
         {
           "type": "Headset",
@@ -218,17 +218,17 @@
         },
         {
           "type": "Mousepad",
-          "name": "Pusheen mouse pad",
+          "name": "Rapture RESPAWN PRO CONTROL XXL",
           "price": 999,
-          "image": "seddy/accessories-06-pusheen-mouse-pad.webp",
-          "link": "https://www.alza.cz/gaming/pusheen-herni-podlozka-na-stul-s-led-osvetlenim-d6862329.htm"
+          "image": "seddy/accessories-06-rapture-respawn-pro-control-xxl.webp",
+          "link": "https://www.alza.cz/rapture-respawn-pro-control-xxl-cerna-d13111931.htm"
         },
         {
           "type": "Monitor",
-          "name": "Acer Nitro VG240Y Gaming",
-          "price": 3790,
-          "image": "seddy/accessories-07-acer-nitro-vg240y-gaming.webp",
-          "link": "https://www.alza.cz/acer-nitro-vg0?dq=5324124"
+          "name": "MSI MAG 255F E20",
+          "price": 2190,
+          "image": "seddy/accessories-07-msi-mag-255f-e20.webp",
+          "link": "https://www.datart.cz/herni-monitor-msi-mag-255f-e20-mag-255f-e20-cerny"
         },
         {
           "type": "Monitor",
@@ -243,6 +243,13 @@
           "price": 1599,
           "image": "seddy/accessories-09-yenkee-ysp-2025-pc.webp",
           "link": "https://www.alza.cz/yenkee-ysp-2025-pc-d6306832.htm"
+        },
+        {
+          "type": "KVM dock",
+          "name": "AV Access iDock C10",
+          "price": 6480,
+          "image": "seddy/accessories-10-av-access-idock-c10.webp",
+          "link": "https://www.avaccess.com/eu/products/idock-c10/"
         }
       ]
     },
@@ -330,10 +337,10 @@
         },
         {
           "type": "Printer",
-          "name": "HP LaserJet M1132",
-          "price": 6790,
-          "image": "seddy/daily-tech-12-hp-laserjet-m1132.webp",
-          "link": "https://www.alza.cz/hp-laserjet-m1132-d168149.htm"
+          "name": "Brother MFC-L8390CDW",
+          "price": 12990,
+          "image": "seddy/daily-tech-12-brother-mfc-l8390cdw.webp",
+          "link": "https://www.alza.cz/brother-mfc-l8390cdw-bazar-d13074384.htm"
         },
         {
           "type": "Smartwatch",
@@ -376,6 +383,13 @@
           "price": 8499,
           "image": "seddy/daily-tech-18-xiaomi-robot-vacuum-x10.webp",
           "link": "https://www.alza.cz/xiaomi-robot-vacuum-x10-eu-d7722806.htm"
+        },
+        {
+          "type": "Wireless charger",
+          "name": "Kuxiu X40 Turbo 3-in-1 MagSafe Stand",
+          "price": 2199,
+          "image": "seddy/daily-tech-19-kuxiu-x40-turbo-3-in-1-magsafe-stand.webp",
+          "link": "https://www.alza.cz/kuxiu-x40-turbo-qi2-2-certified-25w-3-in-1-magsafe-foldable-wireless-charging-stand-black-d13373174.htm"
         }
       ]
     }

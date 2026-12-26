@@ -5,10 +5,10 @@ import Icon from "./Icon.astro";
 
 <div
   data-hover-photo
-  class="hover-photo pointer-events-none fixed top-0 left-0 z-50 hidden size-[300px] rotate-[-4deg] overflow-hidden bg-white p-6 shadow-[0_20px_40px_rgb(0_0_0/0.18)] lg:block"
+  class="hover-photo pointer-events-none fixed top-0 left-0 z-50 hidden size-[300px] rotate-[-4deg] overflow-hidden rounded-[6px] bg-bg p-6 lg:block dark:bg-[#e3e4de]"
   aria-hidden="true"
 >
-  <img alt="" class="block size-full object-contain" />
+  <img alt="" class="product-photo block size-full object-contain" />
 </div>
 
 <dialog id="part-sheet" class="sheet" aria-label="Part detail">
@@ -24,8 +24,8 @@ import Icon from "./Icon.astro";
         <Icon name="close" />
       </button>
     </div>
-    <div class="aspect-[35/24] overflow-hidden bg-white p-6">
-      <img data-sheet-img alt="" class="block size-full object-contain" />
+    <div class="aspect-[35/24] overflow-hidden rounded-[6px] bg-bg p-6 dark:bg-[#e3e4de]">
+      <img data-sheet-img alt="" class="product-photo block size-full object-contain" />
     </div>
     <p data-sheet-name class="sr-only"></p>
     <a

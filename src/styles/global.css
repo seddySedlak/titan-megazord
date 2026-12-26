@@ -109,6 +109,91 @@ body::after {
   text-transform: uppercase;
 }
 
+/* white photo backgrounds blend into the page */
+.product-photo {
+  mix-blend-mode: multiply;
+}
+
+/* big fitted headings must not block clicks on links around them */
+[data-fit] {
+  pointer-events: none;
+}
+
+/* theme icon turns when switching */
+.theme-icon {
+  transition: transform 0.5s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.dark .theme-icon {
+  transform: rotate(180deg);
+}
+
+/* circle reveal when switching theme */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+/* menu icon: two lines that turn into a cross */
+.menu-icon {
+  position: relative;
+  display: block;
+  width: 16px;
+  height: 12px;
+}
+
+.menu-icon span {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1.5px;
+  background: currentColor;
+  transition:
+    top 0.3s ease,
+    transform 0.3s ease 0.1s;
+}
+
+.menu-icon span:first-child {
+  top: 2px;
+}
+
+.menu-icon span:last-child {
+  top: 8.5px;
+}
+
+.menu-icon.is-x span {
+  top: 5.25px;
+  transition:
+    top 0.3s ease,
+    transform 0.3s ease 0.15s;
+}
+
+.menu-icon.is-x span:first-child {
+  transform: rotate(45deg);
+}
+
+.menu-icon.is-x span:last-child {
+  transform: rotate(-45deg);
+}
+
+/* accordions open and close smoothly where supported */
+:root {
+  interpolate-size: allow-keywords;
+}
+
+details::details-content {
+  block-size: 0;
+  overflow: hidden;
+  transition:
+    block-size 0.45s cubic-bezier(0.65, 0, 0.35, 1),
+    content-visibility 0.45s allow-discrete;
+}
+
+details[open]::details-content {
+  block-size: auto;
+}
+
 /* full-screen dialogs (mobile menu) and bottom sheet */
 dialog {
   color: inherit;
@@ -190,6 +275,9 @@ summary::-webkit-details-marker {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .theme-icon,
+  .menu-icon span,
+  details::details-content,
   .peek,
   .hover-photo,
   dialog[open].sheet {

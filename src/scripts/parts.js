@@ -41,6 +41,7 @@ function openSheet(row) {
   sheet.querySelector("[data-sheet-name]").textContent = row.dataset.name;
   const img = sheet.querySelector("[data-sheet-img]");
   img.src = row.dataset.img;
+  img.parentElement.hidden = !row.dataset.img;
   img.alt = row.dataset.name;
   const link = sheet.querySelector("[data-sheet-link]");
   link.hidden = !row.dataset.link;

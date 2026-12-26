@@ -1,0 +1,39 @@
+---
+// maruš easter egg: small tab on the right edge, panel with the clip slides out on hover or tap
+---
+
+<div
+  data-peek
+  class="peek fixed right-0 bottom-[22%] z-40 flex items-center [--peek-tab:22px] lg:top-1/2 lg:bottom-auto lg:-translate-y-1/2 lg:[--peek-tab:40px]"
+>
+  <button
+    type="button"
+    data-peek-toggle
+    aria-expanded="false"
+    aria-controls="marus-panel"
+    aria-label="Peek at Maruš"
+    class="flex h-16 w-[22px] flex-col items-center justify-center gap-2 rounded-l-[10px] bg-inv text-inv-fg lg:h-[120px] lg:w-10"
+  >
+    <img src="/marus/marus-poster.jpg" alt="" width="28" height="28" class="hidden size-7 rounded-[4px] object-cover lg:block" />
+    <span class="label hidden rotate-[-90deg] py-2 lg:block">psst</span>
+    <span class="block h-8 w-1 rounded bg-inv-fg/40 lg:hidden"></span>
+  </button>
+  <div id="marus-panel" class="flex w-[280px] flex-col gap-3 bg-inv p-3 text-inv-fg">
+    <video
+      data-peek-video
+      muted
+      loop
+      playsinline
+      preload="none"
+      poster="/marus/marus-poster.jpg"
+      width="480"
+      height="270"
+      class="aspect-video w-full rounded-[6px] object-cover"
+    >
+      <source src="/marus/marus.webm" type="video/webm" />
+      <source src="/marus/marus.mp4" type="video/mp4" />
+    </video>
+    <span class="display text-2xl">You found Maruš.</span>
+    <span class="label leading-relaxed text-inv-muted">Move away and she goes back to sleep.</span>
+  </div>
+</div>

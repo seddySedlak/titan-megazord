@@ -1,0 +1,102 @@
+---
+// top navbar: desktop links, mobile menu button and full-screen menu
+import Icon from "./Icon.astro";
+import { getMembers, pad } from "../lib/data.js";
+
+const { current = "", sections = [] } = Astro.props;
+const members = await getMembers();
+const menuLinks = [
+  ...members.map((m) => ({ label: m.handle, href: `/${m.slug}`, big: true, active: m.slug === current })),
+  ...sections.map((s) => ({ label: s.title, href: `#${s.id}`, big: false, active: false })),
+];
+---
+
+<header class="relative z-30 px-5 pt-4 lg:px-16 lg:pt-5">
+  <nav class="grid grid-cols-[1fr_auto_1fr] items-center gap-6" aria-label="Main">
+    <div class="flex items-center gap-6">
+      <button
+        type="button"
+        data-theme-toggle
+        aria-label="Invert colours"
+        class="grid size-10 place-items-center rounded-[5px] bg-chip text-chip-fg"
+      >
+        <Icon name="invert" />
+      </button>
+      <ul class="hidden items-center gap-6 lg:flex">
+        {members.map((m) => (
+          <li>
+            <a
+              href={`/${m.slug}`}
+              class:list={["label text-xs hover:underline", m.slug === current && "underline underline-offset-4"]}
+              aria-current={m.slug === current ? "page" : undefined}
+            >
+              {m.handle}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+
+    <a href="/" class="display text-xl tracking-[0.03em] lg:text-[22px]">Titan Megazord</a>
+
+    <div class="flex justify-end">
+      {sections.length > 0 && (
+        <ul class="hidden items-center gap-6 lg:flex">
+          {sections.map((s) => (
+            <li>
+              <a href={`#${s.id}`} class="label text-xs text-muted hover:text-fg">{s.title}</a>
+            </li>
+          ))}
+        </ul>
+      )}
+      <button
+        type="button"
+        data-menu-open
+        aria-label="Open menu"
+        aria-haspopup="dialog"
+        class="grid size-10 place-items-center rounded-[5px] bg-chip text-chip-fg lg:hidden"
+      >
+        <Icon name="menu" />
+      </button>
+    </div>
+  </nav>
+</header>
+
+<dialog id="mobile-menu" class="menu" aria-label="Menu">
+  <div class="flex h-full flex-col px-5 pt-4 pb-7">
+    <div class="grid grid-cols-[1fr_auto_1fr] items-center">
+      <button
+        type="button"
+        data-theme-toggle
+        aria-label="Invert colours"
+        class="grid size-10 place-items-center rounded-[5px] bg-chip text-chip-fg"
+      >
+        <Icon name="invert" />
+      </button>
+      <a href="/" class="display text-xl tracking-[0.03em]">Titan Megazord</a>
+      <button
+        type="button"
+        data-menu-close
+        aria-label="Close menu"
+        class="grid size-10 place-items-center justify-self-end rounded-[5px] bg-soft text-fg"
+      >
+        <Icon name="close" />
+      </button>
+    </div>
+
+    <ul class="mt-9">
+      {menuLinks.map((l, i) => (
+        <li class="border-b border-line">
+          <a href={l.href} data-menu-link class="flex items-end justify-between pt-2.5 pb-2">
+            <span class:list={["display", l.big ? "text-[52px]" : "text-[40px]", l.active && "text-accent"]}>{l.label}</span>
+            <span class="label text-muted">{pad(i + 1)}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+
+    <p class="label mt-auto leading-relaxed">
+      <span class="text-muted">(Titan Megazord)</span><br />Two cousins. Two setups.
+    </p>
+  </div>
+</dialog>

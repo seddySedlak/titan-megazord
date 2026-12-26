@@ -12,10 +12,9 @@ const rows = await Promise.all(
 <details id={section.id} class="group scroll-mt-4 border-t border-fg">
   <summary class="flex cursor-pointer items-center gap-3 py-4 lg:gap-6 lg:py-6">
     <span class="label text-muted">{pad(index + 1)}</span>
-    <h2 class="display flex flex-1 items-start gap-2.5 text-[44px] lg:text-[104px]">
-      {section.title}
-      <span class="label mt-1 text-fg lg:mt-3 lg:text-[13px]">({section.items.length})</span>
-    </h2>
+      <h2 class="display flex-1 text-[44px] lg:text-[104px]">
+        {section.title}
+      </h2>
     <Icon name="minus" size={28} class="hidden group-open:block lg:size-12" />
     <Icon name="plus" size={28} class="block group-open:hidden lg:size-12" />
   </summary>

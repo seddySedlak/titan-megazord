@@ -1,0 +1,74 @@
+---
+// member profile page, one per json file in src/content/members
+import Layout from "../layouts/Layout.astro";
+import Navbar from "../components/Navbar.astro";
+import Footer from "../components/Footer.astro";
+import PartSection from "../components/PartSection.astro";
+import PartPreview from "../components/PartPreview.astro";
+import { getMembers, formatPrice, sumItems, countItems, currentPc, shortPart, pad } from "../lib/data.js";
+
+// builds one page per member
+export async function getStaticPaths() {
+  const members = await getMembers();
+  return members.map((member, i) => ({ params: { member: member.slug }, props: { member, index: i, total: members.length } }));
+}
+
+const { member, index, total } = Astro.props;
+const sections = member.sections.map((s) => ({ id: s.id, title: s.title }));
+const facts = [
+  { value: String(countItems(member)), label: "Items" },
+  { value: formatPrice(sumItems(currentPc(member).items)), label: "Current rig" },
+  { value: shortPart(member, "CPU"), label: "CPU" },
+  { value: shortPart(member, "GPU"), label: "GPU" },
+];
+const title = `${member.handle}'s PC Build & Setup · Titan Megazord`;
+const description = `${member.fullName}'s current and previous PC builds, accessories and daily tech, with what each part cost.`;
+---
+
+<Layout title={title} description={description} ogImage={`/og/${member.slug}.png`}>
+  <div id="top" class="accent-scope" style={`--a-light:${member.accent};--a-dark:${member.accentDark}`}>
+    <Navbar current={member.slug} sections={sections} />
+
+    <main>
+      <section data-hero class="sticky top-0 z-0">
+        <div class="px-5 pt-7 pb-6 lg:px-16 lg:pt-12 lg:pb-8">
+          <div class="label flex flex-col gap-1.5 lg:flex-row lg:items-center lg:justify-between lg:text-xs">
+            <span class="text-muted">(Profile {pad(index + 1)} / {pad(total)})</span>
+            <span>{member.fullName}</span>
+            <ul class="flex gap-4">
+              {member.socials.map((s) => (
+                <li><a href={s.url} target="_blank" rel="noopener" class="hover:underline">{s.label} ↗</a></li>
+              ))}
+            </ul>
+          </div>
+          <h1 data-fit class="display mt-3 whitespace-nowrap text-[38vw] text-accent lg:mt-4">{member.handle}</h1>
+        </div>
+
+        <dl class="grid grid-cols-2 gap-4 px-5 pb-10 lg:grid-cols-4 lg:gap-12 lg:px-16 lg:pb-16">
+          {facts.map((f) => (
+            <div class="flex flex-col-reverse gap-1">
+              <dt class="label text-muted">({f.label})</dt>
+              <dd class="display whitespace-nowrap text-3xl lg:text-[64px]">{f.value}</dd>
+            </div>
+          ))}
+        </dl>
+        <div data-hero-dim class="pointer-events-none absolute inset-0 bg-black opacity-0"></div>
+      </section>
+
+      <div data-sections class="slide-over relative z-10 bg-bg px-5 pt-10 pb-12 lg:px-16 lg:pt-20 lg:pb-24">
+        <div class="flex flex-col gap-10 lg:gap-18">
+          {member.sections.map((section, i) => <PartSection section={section} index={i} />)}
+        </div>
+        <div data-sections-dim class="pointer-events-none absolute inset-0 bg-black opacity-0"></div>
+      </div>
+    </main>
+
+    <Footer sections={sections} />
+    <PartPreview />
+  </div>
+</Layout>
+
+<script>
+  import "../scripts/parts.js";
+  import "../scripts/scroll.js";
+</script>

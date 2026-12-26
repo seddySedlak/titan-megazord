@@ -1,0 +1,60 @@
+---
+// one profile section: accordion head, list of parts and optional total
+import Icon from "./Icon.astro";
+import { formatPrice, sumItems, productImageUrl, pad } from "../lib/data.js";
+
+const { section, index } = Astro.props;
+const rows = await Promise.all(
+  section.items.map(async (item, i) => ({ ...item, num: pad(i + 1), img: await productImageUrl(item) })),
+);
+---
+
+<details id={section.id} open class="group scroll-mt-4 border-t border-fg">
+  <summary class="flex cursor-pointer items-center gap-3 py-4 lg:gap-6 lg:py-6">
+    <span class="label text-muted">{pad(index + 1)}</span>
+    <h2 class="display flex flex-1 items-start gap-2.5 text-[44px] lg:text-[104px]">
+      {section.title}
+      <span class="label mt-1 text-fg lg:mt-3 lg:text-[13px]">({section.items.length})</span>
+    </h2>
+    <Icon name="minus" size={28} class="hidden group-open:block lg:size-12" />
+    <Icon name="plus" size={28} class="block group-open:hidden lg:size-12" />
+  </summary>
+
+  <ul class="pt-2 lg:pt-3">
+    {rows.map((r) => {
+      const Tag = r.link ? "a" : "button";
+      return (
+        <li>
+          <Tag
+            {...(r.link ? { href: r.link, target: "_blank", rel: "noopener" } : { type: "button" })}
+            data-part
+            data-num={r.num}
+            data-type={r.type}
+            data-name={r.name}
+            data-price={formatPrice(r.price)}
+            data-img={r.img}
+            data-link={r.link ?? ""}
+            class="group/row grid w-full grid-cols-[1.25rem_1fr] gap-3 py-2.5 text-left lg:grid-cols-[2rem_1fr_9rem_7rem_1.25rem] lg:items-center lg:gap-7 lg:py-2"
+          >
+            <span class="label pt-1.5 text-muted group-hover/row:text-accent lg:pt-0">{r.num}</span>
+            <span class="flex flex-col gap-1.5 lg:contents">
+              <span class="display text-[30px] group-hover/row:text-accent group-active/row:text-accent lg:text-[56px]">{r.name}</span>
+              <span class="flex gap-3 lg:contents">
+                <span class="label text-muted lg:text-right">{r.type}</span>
+                <span class="text-[11px] lg:text-right lg:text-[13px] group-hover/row:text-accent">{formatPrice(r.price)}</span>
+              </span>
+            </span>
+            <span class="hidden lg:block">{r.link && <Icon name="arrow" class="group-hover/row:text-accent" />}</span>
+          </Tag>
+        </li>
+      );
+    })}
+  </ul>
+
+  {section.showTotal && (
+    <div class="flex items-center justify-between pt-4 pb-2 lg:pt-6">
+      <span class="label text-muted">(Total paid)</span>
+      <span class="display text-[44px] text-accent lg:text-[88px]">{formatPrice(sumItems(section.items))}</span>
+    </div>
+  )}
+</details>

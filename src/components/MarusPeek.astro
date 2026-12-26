@@ -1,5 +1,5 @@
 ---
-// maruš easter egg: hidden tab that grows in near the right edge, opens a looping clip on click
+// maruš easter egg: hidden tab that peeks out more the closer the cursor gets, opens a looping clip on click
 ---
 
 <div data-peek class="peek fixed top-1/2 right-0 z-40 -translate-y-1/2">
@@ -9,9 +9,9 @@
     aria-expanded="false"
     aria-controls="marus-panel"
     aria-label="Peek at Maruš"
-    class="peek-tab group flex h-[120px] w-10 items-center justify-center rounded-l-[10px] bg-inv text-inv-fg"
+    class="peek-tab flex h-[120px] w-10 cursor-pointer items-center justify-center rounded-l-[10px] bg-inv text-inv-fg"
   >
-    <span class="label rotate-[-90deg] opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100">secret</span>
+    <span class="peek-label label rotate-[-90deg]">secret</span>
   </button>
   <div id="marus-panel" class="peek-panel absolute top-1/2 right-0 w-[min(320px,80vw)] rounded-l-[10px] bg-inv p-2">
     <video

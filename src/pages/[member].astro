@@ -54,7 +54,7 @@ const description = `${member.fullName}'s current and previous PC builds, access
     </section>
 
     <main data-sections class="slide-over sticky z-10 bg-bg px-5 pt-10 pb-12 lg:px-16 lg:pt-20 lg:pb-24">
-      <div class="flex flex-col gap-10 lg:gap-18">
+      <div class="flex flex-col">
         {member.sections.map((section, i) => <PartSection section={section} index={i} />)}
       </div>
       <div data-sections-dim class="pointer-events-none absolute inset-0 bg-black opacity-0"></div>

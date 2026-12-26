@@ -1,0 +1,383 @@
+{
+  "slug": "seddy",
+  "handle": "SeddY",
+  "fullName": "Tomáš \"SeddY\" Sedlák",
+  "order": 1,
+  "accent": "#2b4bff",
+  "accentDark": "#5470ff",
+  "socials": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/tomas_seddy_sedlak/"
+    },
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/TomasseddySedlak/"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/seddySedlak"
+    }
+  ],
+  "sections": [
+    {
+      "id": "current-pc",
+      "title": "Current PC",
+      "showTotal": true,
+      "items": [
+        {
+          "type": "CPU",
+          "name": "Intel Core i7-12700K",
+          "price": 12990,
+          "image": "seddy/current-pc-01-intel-core-i7-12700k.webp",
+          "short": "i7-12700K",
+          "link": "https://www.alza.cz/intel-core-i7-12700k-d6736077.htm"
+        },
+        {
+          "type": "GPU",
+          "name": "ASUS STRIX GAMING GeForce GTX 1060 6G",
+          "price": 12799,
+          "image": "seddy/current-pc-02-asus-strix-gaming-geforce-gtx-1060-6g.webp",
+          "short": "GTX 1060",
+          "link": "https://www.alza.cz/asus-strix-gaming-gtx1060-6gb-d4373222.htm"
+        },
+        {
+          "type": "RAM",
+          "name": "Kingston FURY 32GB KIT DDR5 6000MHz CL30",
+          "price": 3200,
+          "image": "seddy/current-pc-03-kingston-fury-32gb-kit-ddr5-6000mhz-cl30.webp",
+          "link": "https://www.alza.cz/kingston-fury-32gb-kit-ddr5-6000mt-s-cl30-beast-rgb-d12710886.htm"
+        },
+        {
+          "type": "Motherboard",
+          "name": "ASUS TUF GAMING B760M-PLUS WIFI",
+          "price": 5089,
+          "image": "seddy/current-pc-04-asus-tuf-gaming-b760m-plus-wifi.webp",
+          "link": "https://www.alza.cz/asus-tuf-gaming-b760m-plus-wifi-d7986294.htm"
+        },
+        {
+          "type": "SSD",
+          "name": "Samsung 970 EVO 250GB",
+          "price": 2290,
+          "image": "seddy/current-pc-05-samsung-970-evo-250gb.webp",
+          "link": "https://www.alza.cz/samsung-970-evo-250gb-d5319057.htm"
+        },
+        {
+          "type": "SSD",
+          "name": "Kingston FURY Renegade NVMe 2TB",
+          "price": 3719,
+          "image": "seddy/current-pc-06-kingston-fury-renegade-nvme-2tb.webp",
+          "link": "https://www.alza.cz/kingston-fury-renegade-nvme-2tb-d6817202.htm"
+        },
+        {
+          "type": "SSD",
+          "name": "Samsung 870 EVO 500GB",
+          "price": 1499,
+          "image": "seddy/current-pc-07-samsung-870-evo-500gb.webp",
+          "link": "https://www.alza.cz/samsung-870-evo-500gb-d6308917.htm"
+        },
+        {
+          "type": "HDD",
+          "name": "Seagate BarraCuda 2TB",
+          "price": 1689,
+          "image": "seddy/current-pc-08-seagate-barracuda-2tb.webp",
+          "link": "https://www.alza.cz/seagate-barracuda-2tb-d5323006.htm"
+        },
+        {
+          "type": "Power supply",
+          "name": "Seasonic Focus Plus 550",
+          "price": 2099,
+          "image": "seddy/current-pc-09-seasonic-focus-plus-550.webp",
+          "link": "https://www.alza.cz/seasonic-focus-plus-550-gold-d5041954.htm"
+        },
+        {
+          "type": "CPU cooler",
+          "name": "Endorfy Fortis 5",
+          "price": 1299,
+          "image": "seddy/current-pc-10-endorfy-fortis-5.webp",
+          "link": "https://www.alza.cz/endorfy-fortis-5-d7617318.htm"
+        },
+        {
+          "type": "Case",
+          "name": "Phanteks Enthoo Evolv mATX",
+          "price": 2789,
+          "image": "seddy/current-pc-11-phanteks-enthoo-evolv-matx.webp",
+          "link": "https://www.alza.cz/phanteks-enthoo-evolv-matx-tempered-stribrna-d4923447.htm"
+        }
+      ]
+    },
+    {
+      "id": "previous-pc",
+      "title": "Previous PC",
+      "showTotal": true,
+      "items": [
+        {
+          "type": "CPU",
+          "name": "Intel Core i3-8300",
+          "price": 4990,
+          "image": "seddy/previous-pc-01-intel-core-i3-8300.webp",
+          "link": "https://www.alza.cz/intel-core-i3-8300-d5277519.htm"
+        },
+        {
+          "type": "GPU",
+          "name": "MSI GeForce GTX 1050 Ti GAMING X 4G",
+          "price": 5199,
+          "image": "seddy/previous-pc-02-msi-geforce-gtx-1050-ti-gaming-x-4g.webp",
+          "link": "https://www.alza.cz/msi-gtx-1050-ti-gaming-x-4g-d4529148.htm"
+        },
+        {
+          "type": "RAM",
+          "name": "Kingston FURY 16GB KIT DDR4 2666MHz",
+          "price": 2400,
+          "image": "seddy/previous-pc-03-kingston-fury-16gb-kit-ddr4-2666mhz.webp",
+          "link": "https://www.alza.cz/kingston-fury-16gb-kit-ddr4-2666mhz-cl16-beast-rgb-d6622615.htm"
+        },
+        {
+          "type": "Motherboard",
+          "name": "ASUS ROG STRIX B360-G GAMING",
+          "price": 2499,
+          "image": "seddy/previous-pc-04-asus-rog-strix-b360-g-gaming.webp",
+          "link": "https://www.alza.cz/asus-rog-strix-b360-g-gaming-d5289339.htm"
+        },
+        {
+          "type": "SSD",
+          "name": "Samsung 970 EVO 250GB",
+          "price": 2290,
+          "image": "seddy/previous-pc-05-samsung-970-evo-250gb.webp",
+          "link": "https://www.alza.cz/samsung-970-evo-250gb-d5319057.htm"
+        },
+        {
+          "type": "HDD",
+          "name": "Seagate BarraCuda 2TB",
+          "price": 1689,
+          "image": "seddy/previous-pc-06-seagate-barracuda-2tb.webp",
+          "link": "https://www.alza.cz/seagate-barracuda-2tb-d5323006.htm"
+        },
+        {
+          "type": "Power supply",
+          "name": "Seasonic Focus Plus 550",
+          "price": 2099,
+          "image": "seddy/previous-pc-07-seasonic-focus-plus-550.webp",
+          "link": "https://www.alza.cz/seasonic-focus-plus-550-gold-d5041954.htm"
+        },
+        {
+          "type": "CPU cooler",
+          "name": "SilentiumPC Fera 3",
+          "price": 649,
+          "image": "seddy/previous-pc-08-silentiumpc-fera-3.webp",
+          "link": "https://www.alza.cz/gaming/silentiumpc-fera-3-he1224-d4076308.htm"
+        },
+        {
+          "type": "Case",
+          "name": "Cooler Master MASTERBOX MB400L",
+          "price": 1549,
+          "image": "seddy/previous-pc-09-cooler-master-masterbox-mb400l.webp",
+          "link": "https://www.alza.cz/cooler-master-masterbox-mb400l-without-odd-d8570567.htm?evt=ac&pos=1&qid=LuigisBox_d5432b72-880c-4a0e-aeb7-ac62a2c0032e"
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "title": "Accessories",
+      "showTotal": false,
+      "items": [
+        {
+          "type": "Mouse",
+          "name": "Logitech G502 Hero",
+          "price": 1799,
+          "image": "seddy/accessories-01-logitech-g502-hero.webp",
+          "link": "https://www.alza.cz/logitech-g502-hero-d5454225.htm"
+        },
+        {
+          "type": "Mouse",
+          "name": "Logitech G Pro Wireless",
+          "price": 2499,
+          "image": "seddy/accessories-02-logitech-g-pro-wireless.webp",
+          "link": "https://www.alza.cz/logitech-g-pro-wireless-d5447932.htm?evt=ac"
+        },
+        {
+          "type": "Keyboard",
+          "name": "Razer Ornata V2",
+          "price": 2560,
+          "image": "seddy/accessories-03-razer-ornata-v2.webp",
+          "link": "https://www.alza.cz/razer-ornata-v2-d6104407.htm"
+        },
+        {
+          "type": "Headset",
+          "name": "HyperX Cloud II",
+          "price": 1825,
+          "image": "seddy/accessories-04-hyperx-cloud-ii.webp",
+          "link": "https://www.alza.cz/hyperx-cloud-ii-headset-cervena-d2304470.htm"
+        },
+        {
+          "type": "Microphone",
+          "name": "Blue Snowball iCE",
+          "price": 1699,
+          "image": "seddy/accessories-05-blue-snowball-ice.webp",
+          "link": "https://www.alza.cz/blue-snowball-ice-usb-black-d6469340.htm"
+        },
+        {
+          "type": "Mousepad",
+          "name": "Pusheen mouse pad",
+          "price": 999,
+          "image": "seddy/accessories-06-pusheen-mouse-pad.webp",
+          "link": "https://www.alza.cz/gaming/pusheen-herni-podlozka-na-stul-s-led-osvetlenim-d6862329.htm"
+        },
+        {
+          "type": "Monitor",
+          "name": "Acer Nitro VG240Y Gaming",
+          "price": 3790,
+          "image": "seddy/accessories-07-acer-nitro-vg240y-gaming.webp",
+          "link": "https://www.alza.cz/acer-nitro-vg0?dq=5324124"
+        },
+        {
+          "type": "Monitor",
+          "name": "Dell P2421D",
+          "price": 6680,
+          "image": "seddy/accessories-08-dell-p2421d.webp",
+          "link": "https://www.alza.cz/23-8-dell-p2421d-d5796916.htm"
+        },
+        {
+          "type": "Speakers",
+          "name": "YENKEE YSP 2025 PC",
+          "price": 1599,
+          "image": "seddy/accessories-09-yenkee-ysp-2025-pc.webp",
+          "link": "https://www.alza.cz/yenkee-ysp-2025-pc-d6306832.htm"
+        }
+      ]
+    },
+    {
+      "id": "daily-tech",
+      "title": "Daily Tech",
+      "showTotal": false,
+      "items": [
+        {
+          "type": "Voice assistant",
+          "name": "Google Nest Mini 2. gen",
+          "price": 1190,
+          "image": "seddy/daily-tech-01-google-nest-mini-2-gen.webp",
+          "link": "https://www.alza.cz/google-nest-mini-2-generace-charcoal-d5695872.htm"
+        },
+        {
+          "type": "Wireless charger",
+          "name": "Epico 2in1 wireless charger",
+          "price": 1399,
+          "image": "seddy/daily-tech-02-epico-2in1-wireless-charger.webp",
+          "link": "https://www.alza.cz/epico-2in1-magnetic-wireless-charger-ii-magsafe-compatible-space-gray-d7187362.htm?o=8"
+        },
+        {
+          "type": "Laptop",
+          "name": "Dell Vostro 5410",
+          "price": 27999,
+          "image": "seddy/daily-tech-03-dell-vostro-5410.webp",
+          "link": "https://www.alza.cz/dell-vostro-5370?dq=6591865"
+        },
+        {
+          "type": "Phone",
+          "name": "Xiaomi Mi 9",
+          "price": 9990,
+          "image": "seddy/daily-tech-04-xiaomi-mi-9.webp",
+          "link": "https://www.alza.cz/xiaomi-mi-9?dq=5557313"
+        },
+        {
+          "type": "Phone",
+          "name": "iPhone 13",
+          "price": 21990,
+          "image": "seddy/daily-tech-05-iphone-13.webp",
+          "link": "https://www.iwant.cz/Apple-iPhone-13-128GB-zeleny-p107757"
+        },
+        {
+          "type": "Tablet",
+          "name": "Apple iPad Air 11\" (2024)",
+          "price": 17990,
+          "image": "seddy/daily-tech-06-apple-ipad-air-11-2024.webp",
+          "link": "https://www.iwant.cz/Apple-iPad-Air-11-128GB-Wi-Fi-vesmirne-sedy-2024--p133016"
+        },
+        {
+          "type": "Console",
+          "name": "Sony PlayStation 3 Slim",
+          "price": 7990,
+          "image": "seddy/daily-tech-07-sony-playstation-3-slim.webp",
+          "link": "https://www.alza.cz/gaming/sony-playstation-3-slim-320gb-d190104.htm"
+        },
+        {
+          "type": "Console",
+          "name": "PlayStation 5 Slim",
+          "price": 13990,
+          "image": "seddy/daily-tech-08-playstation-5-slim.webp",
+          "link": "https://www.alza.cz/gaming/playstation-5-slim-s-mechanikou?dq=8078676"
+        },
+        {
+          "type": "TV",
+          "name": "Hisense 65E7KQ PRO",
+          "price": 16990,
+          "image": "seddy/daily-tech-09-hisense-65e7kq-pro.webp",
+          "link": "https://www.alza.cz/65-hisense-65e7kq-pro-d7752037.htm"
+        },
+        {
+          "type": "Shaver",
+          "name": "Philips OneBlade",
+          "price": 1699,
+          "image": "seddy/daily-tech-10-philips-oneblade.webp",
+          "link": "https://www.alza.cz/philips-oneblade-face-and-body-qp2630-30-d5525970.htm"
+        },
+        {
+          "type": "Toothbrush",
+          "name": "Philips Sonicare 4500",
+          "price": 2699,
+          "image": "seddy/daily-tech-11-philips-sonicare-4500.webp",
+          "link": "https://www.philips.cz/c-p/HX6830_44/sonicare-protectiveclean-4500-sonicky-elektricky-zubni-kartacek"
+        },
+        {
+          "type": "Printer",
+          "name": "HP LaserJet M1132",
+          "price": 6790,
+          "image": "seddy/daily-tech-12-hp-laserjet-m1132.webp",
+          "link": "https://www.alza.cz/hp-laserjet-m1132-d168149.htm"
+        },
+        {
+          "type": "Smartwatch",
+          "name": "Apple Watch Series 9",
+          "price": 11490,
+          "image": "seddy/daily-tech-13-apple-watch-series-9.webp",
+          "link": "https://www.alza.cz/apple-watch-series-9-45mm-temne-inkoustovy-hlinik-s-temne-inkoustovym-sportovnim-reminkem-s-m-d7928003.htm"
+        },
+        {
+          "type": "Earbuds",
+          "name": "AirPods Pro 2022",
+          "price": 6690,
+          "image": "seddy/daily-tech-14-airpods-pro-2022.webp",
+          "link": "https://www.iwant.cz/Apple-AirPods-Pro-bezdratova-sluchatka-s-MagSafe-pouzdrem-2022-bila-p112119"
+        },
+        {
+          "type": "Stylus",
+          "name": "Apple Pencil Pro",
+          "price": 3690,
+          "image": "seddy/daily-tech-15-apple-pencil-pro.webp",
+          "link": "https://www.iwant.cz/Apple-Pencil-Pro-tuzka-bila-p133128"
+        },
+        {
+          "type": "Smart lamp",
+          "name": "Xiaomi Mi Bedside Lamp 2",
+          "price": 1299,
+          "image": "seddy/daily-tech-16-xiaomi-mi-bedside-lamp-2.webp",
+          "link": "https://www.alza.cz/xiaomi-mi-bedside-lamp-2-d5667641.htm"
+        },
+        {
+          "type": "Ceiling light",
+          "name": "Yeelight Ceiling Light C2001C450",
+          "price": 1190,
+          "image": "seddy/daily-tech-17-yeelight-ceiling-light-c2001c450.webp",
+          "link": "https://www.mironet.cz/yeelight-led-ceiling-light-c2001c450-50w-3500-lm-27006500k-prumer-455-mm-bila+dp525350/"
+        },
+        {
+          "type": "Robot vacuum",
+          "name": "Xiaomi Robot Vacuum X10",
+          "price": 8499,
+          "image": "seddy/daily-tech-18-xiaomi-robot-vacuum-x10.webp",
+          "link": "https://www.alza.cz/xiaomi-robot-vacuum-x10-eu-d7722806.htm"
+        }
+      ]
+    }
+  ]
+}

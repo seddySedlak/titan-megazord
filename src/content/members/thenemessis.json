@@ -1,0 +1,320 @@
+{
+  "slug": "thenemessis",
+  "handle": "TheNemessiS",
+  "fullName": "Radek \"TheNemessiS\" Műller",
+  "order": 2,
+  "accent": "#16a34a",
+  "accentDark": "#22c55e",
+  "socials": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/radyyy_m/"
+    },
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/radek.muller.52"
+    },
+    {
+      "label": "TikTok",
+      "url": "https://www.tiktok.com/@rdiiikm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "current-pc",
+      "title": "Current PC",
+      "showTotal": true,
+      "items": [
+        {
+          "type": "CPU",
+          "name": "Intel Core i7-12700K",
+          "price": 12990,
+          "image": "thenemessis/current-pc-01-intel-core-i7-12700k.webp",
+          "short": "i7-12700K",
+          "link": "https://www.alza.cz/intel-core-i7-12700kf-d6767571.htm"
+        },
+        {
+          "type": "GPU",
+          "name": "MSI GeForce RTX 4060 GAMING X 8G",
+          "price": 9299,
+          "image": "thenemessis/current-pc-02-msi-geforce-rtx-4060-gaming-x-8g.webp",
+          "short": "RTX 4060",
+          "link": "https://www.alza.cz/msi-geforce-rtx-4060-gaming-x-8g-d7806175.htm"
+        },
+        {
+          "type": "RAM",
+          "name": "Kingston FURY 16GB KIT DDR5 6000MHz CL40",
+          "price": 2399,
+          "image": "thenemessis/current-pc-03-kingston-fury-16gb-kit-ddr5-6000mhz-cl40.webp",
+          "link": "https://www.alza.cz/kingston-fury-16gb-kit-ddr5-6000mhz-cl40-beast-black-rgb-d7189050.htm"
+        },
+        {
+          "type": "Motherboard",
+          "name": "ASUS PRIME B760-PLUS",
+          "price": 4099,
+          "image": "thenemessis/current-pc-04-asus-prime-b760-plus.webp",
+          "link": "https://www.alza.cz/asus-prime-b760-plus-d7986296.htm"
+        },
+        {
+          "type": "SSD",
+          "name": "Samsung 860 EVO 250GB",
+          "price": 1199,
+          "image": "thenemessis/current-pc-05-samsung-860-evo-250gb.webp",
+          "link": "https://www.alza.cz/samsung-860-evo-250gb-d5258007.htm"
+        },
+        {
+          "type": "HDD",
+          "name": "Seagate BarraCuda 1TB",
+          "price": 1299,
+          "image": "thenemessis/current-pc-06-seagate-barracuda-1tb.webp",
+          "link": "https://www.alza.cz/seagate-barracuda-1tb-d4494384.htm"
+        },
+        {
+          "type": "Case fan",
+          "name": "ARCTIC P12 PWM PST A-RGB 0dB Black",
+          "price": 349,
+          "image": "thenemessis/current-pc-07-arctic-p12-pwm-pst-a-rgb-0db-black.webp",
+          "link": "https://www.alza.cz/arctic-p12-pwm-pst-a-rgb-0db-black-d6479304.htm"
+        },
+        {
+          "type": "CPU cooler",
+          "name": "Endorfy Fera 5 ARGB",
+          "price": 999,
+          "image": "thenemessis/current-pc-08-endorfy-fera-5-argb.webp",
+          "link": "https://www.alza.cz/endorfy-fera-5-argb-d7617319.htm"
+        },
+        {
+          "type": "Power supply",
+          "name": "Seasonic Focus GX 750 Gold",
+          "price": 2599,
+          "image": "thenemessis/current-pc-09-seasonic-focus-gx-750-gold.webp",
+          "link": "https://www.alza.cz/seasonic-focus-gx-750w-gold-d5711814.htm"
+        },
+        {
+          "type": "Case",
+          "name": "Metallic Gear by Phanteks NEO V2 Silver",
+          "price": 1799,
+          "image": "thenemessis/current-pc-10-metallic-gear-by-phanteks-neo-v2-silver.webp",
+          "link": "https://www.alza.cz/metallic-gear-by-phanteks-neo-v2-silver-d6102831.htm"
+        }
+      ]
+    },
+    {
+      "id": "previous-pc",
+      "title": "Previous PC",
+      "showTotal": true,
+      "items": [
+        {
+          "type": "CPU",
+          "name": "AMD FX-8300",
+          "price": 3459,
+          "image": "thenemessis/previous-pc-01-amd-fx-8300.webp",
+          "link": "https://www.alza.cz/amd-fx-8300-d2275598.htm"
+        },
+        {
+          "type": "GPU",
+          "name": "SAPPHIRE PULSE Radeon RX 560 4G O",
+          "price": 3199,
+          "image": "thenemessis/previous-pc-02-sapphire-pulse-radeon-rx-560-4g-o.webp",
+          "link": "https://www.sapphiretech.com/en/consumer/pulse-rx-560-4g-g5-16-cu-1"
+        },
+        {
+          "type": "RAM",
+          "name": "Corsair 8GB KIT DDR3 2666MHz CL12",
+          "price": 2399,
+          "image": "thenemessis/previous-pc-03-corsair-8gb-kit-ddr3-2666mhz-cl12.webp",
+          "link": "https://www.alza.cz/corsair-8gb-kit-ddr3-2666mhz-cl12-vengeance-pro-red-d2261519.htm"
+        },
+        {
+          "type": "Motherboard",
+          "name": "ASUS M5A97 R2.0",
+          "price": 1999,
+          "image": "thenemessis/previous-pc-04-asus-m5a97-r2-0.webp",
+          "link": "https://www.alza.cz/asus-m5a97-r2-0-d355391.htm"
+        },
+        {
+          "type": "SSD",
+          "name": "Samsung 860 EVO 250GB",
+          "price": 1199,
+          "image": "thenemessis/previous-pc-05-samsung-860-evo-250gb.webp",
+          "link": "https://www.alza.cz/asus-m5a97-r2-0-d355391.htm"
+        },
+        {
+          "type": "HDD",
+          "name": "Seagate BarraCuda 1TB",
+          "price": 1299,
+          "image": "thenemessis/previous-pc-06-seagate-barracuda-1tb.webp",
+          "link": "https://www.alza.cz/seagate-barracuda-1tb-d4494384.htm"
+        },
+        {
+          "type": "Power supply",
+          "name": "Cooler Master MWE 500",
+          "price": 1899,
+          "image": "thenemessis/previous-pc-07-cooler-master-mwe-500.webp",
+          "link": "https://www.alza.cz/cooler-master-mwe-500-d5268528.htm"
+        },
+        {
+          "type": "Case",
+          "name": "EVOLVEO K2",
+          "price": 799,
+          "image": "thenemessis/previous-pc-08-evolveo-k2.webp",
+          "link": "https://www.alza.cz/evolveo-k2-cerna-cervena-d460416.htm"
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "title": "Accessories",
+      "showTotal": false,
+      "items": [
+        {
+          "type": "Mouse",
+          "name": "Logitech G502 Hero",
+          "price": 1799,
+          "image": "thenemessis/accessories-01-logitech-g502-hero.webp",
+          "link": "https://www.alza.cz/logitech-g502-hero-d5454225.htm?evt=ac&pos=1&qid=LuigisBox_22ad3ee0-dd5a-438f-ad81-865a35703534"
+        },
+        {
+          "type": "Keyboard",
+          "name": "Razer Ornata Chroma US",
+          "price": 2399,
+          "image": "thenemessis/accessories-02-razer-ornata-chroma-us.webp",
+          "link": "https://www.alza.cz/razer-ornata-chroma-d4460823.htm"
+        },
+        {
+          "type": "Microphone",
+          "name": "Blue Snowball iCE USB",
+          "price": 1699,
+          "image": "thenemessis/accessories-03-blue-snowball-ice-usb.webp",
+          "link": "https://www.alza.cz/blue-snowball-ice-usb-black-d6469340.htm"
+        },
+        {
+          "type": "Headset",
+          "name": "HyperX Cloud Alpha Blackout",
+          "price": 2690,
+          "image": "thenemessis/accessories-04-hyperx-cloud-alpha-blackout.webp",
+          "link": "https://www.alza.cz/hyperx-cloud-alpha-blackout-d6730995.htm"
+        },
+        {
+          "type": "Mousepad",
+          "name": "OZONE Ground Level EVO Game Pad",
+          "price": 999,
+          "image": "thenemessis/accessories-05-ozone-ground-level-evo-game-pad.webp",
+          "link": "https://www.alza.cz/ozone-ground-level-evo-game-pad-d4329436.htm?ccname=Alza-PC+dopl%C5%88ky-My%C5%A1i-P%C5%99%C3%ADslu%C5%A1enstv%C3%AD"
+        },
+        {
+          "type": "Monitor",
+          "name": "27 MSI G274F",
+          "price": 4490,
+          "image": "thenemessis/accessories-06-27-msi-g274f.webp",
+          "link": "https://www.alza.cz/27-msi-g274f-d9193909.htm?evt=ac"
+        },
+        {
+          "type": "Speakers",
+          "name": "Fenda F&D A140X",
+          "price": 1499,
+          "image": "thenemessis/accessories-07-fenda-f-d-a140x.webp",
+          "link": "https://www.alza.cz/fenda-fd-a140x-d5593508.htm"
+        }
+      ]
+    },
+    {
+      "id": "daily-tech",
+      "title": "Daily Tech",
+      "showTotal": false,
+      "items": [
+        {
+          "type": "Voice assistant",
+          "name": "Google Nest Mini 2. gen",
+          "price": 1190,
+          "image": "thenemessis/daily-tech-01-google-nest-mini-2-gen.webp",
+          "link": "https://www.alza.cz/google-nest-mini-2-generace-charcoal-d5695872.htm"
+        },
+        {
+          "type": "Wireless charger",
+          "name": "Epico Ultraslim Wireless Charging Pad",
+          "price": 999,
+          "image": "thenemessis/daily-tech-02-epico-ultraslim-wireless-charging-pad.webp",
+          "link": "https://www.alza.cz/epico-ultraslim-wireless-charging-pad-10w75w5w-black-built-in-cable-d5527290.htm"
+        },
+        {
+          "type": "Laptop",
+          "name": "Macbook Air 13 M1",
+          "price": 29999,
+          "image": "thenemessis/daily-tech-03-macbook-air-13-m1.webp",
+          "link": "https://www.alza.cz/macbook-air-13-m1-2020?dq=6243351"
+        },
+        {
+          "type": "Phone",
+          "name": "Xiaomi Mi 9",
+          "price": 9990,
+          "image": "thenemessis/daily-tech-04-xiaomi-mi-9.webp",
+          "link": "https://www.alza.cz/xiaomi-mi-9?dq=5557313"
+        },
+        {
+          "type": "Phone",
+          "name": "iPhone 13",
+          "price": 21990,
+          "image": "thenemessis/daily-tech-05-iphone-13.webp",
+          "link": "https://www.iwant.cz/Apple-iPhone-13-128GB-zeleny-p107757"
+        },
+        {
+          "type": "Console",
+          "name": "PlayStation 4 Slim",
+          "price": 7990,
+          "image": "thenemessis/daily-tech-06-playstation-4-slim.webp",
+          "link": "https://www.alza.cz/gaming/playstation-4-slim-500gb-d4463621.htm"
+        },
+        {
+          "type": "Shaver",
+          "name": "Philips OneBlade QP2630/30",
+          "price": 1699,
+          "image": "thenemessis/daily-tech-07-philips-oneblade-qp2630-30.webp",
+          "link": "https://www.alza.cz/philips-oneblade-face-and-body-qp2630-30-d5525970.htm"
+        },
+        {
+          "type": "Smartwatch",
+          "name": "Apple Watch Series 8 45mm",
+          "price": 7990,
+          "image": "thenemessis/daily-tech-08-apple-watch-series-8-45mm.webp",
+          "link": "https://www.iwant.cz/Apple-Watch-Series-8-45mm-inkoustovy-hlinik-s-inkoustovym-sportovnim-reminkem-p112157"
+        },
+        {
+          "type": "Tablet",
+          "name": "Apple iPad Air 256GB Wi-Fi space gray",
+          "price": 22490,
+          "image": "thenemessis/daily-tech-09-apple-ipad-air-256gb-wi-fi-space-gray.webp",
+          "link": "https://www.iwant.cz/Apple-iPad-Air-256GB-Wi-Fi-vesmirne-sedy-2022--p107749"
+        },
+        {
+          "type": "Stylus",
+          "name": "Apple Pencil 2.gen",
+          "price": 3490,
+          "image": "thenemessis/daily-tech-10-apple-pencil-2-gen.webp",
+          "link": "https://www.iwant.cz/Apple-Pencil-2-tuzka-bila-p44447"
+        },
+        {
+          "type": "Earbuds",
+          "name": "Apple AirPods 3. gen (without MagSafe)",
+          "price": 4199,
+          "image": "thenemessis/daily-tech-11-apple-airpods-3-gen-without-magsafe.webp",
+          "link": "https://www.iwant.cz/Apple-AirPods-bezdratova-sluchatka-s-Lightning-nabijecim-pouzdrem-2021-bila-p112819"
+        },
+        {
+          "type": "Smart lamp",
+          "name": "Xiaomi Mi Bedside Lamp 2",
+          "price": 1290,
+          "image": "thenemessis/daily-tech-12-xiaomi-mi-bedside-lamp-2.webp",
+          "link": "https://www.alza.cz/xiaomi-mi-bedside-lamp-2-d5667641.htm"
+        },
+        {
+          "type": "Printer",
+          "name": "Samsung SL-M2875ND",
+          "price": 7790,
+          "image": "thenemessis/daily-tech-13-samsung-sl-m2875nd.webp",
+          "link": "https://www.alza.cz/samsung-sl-m2875nd-bila-d441302.htm"
+        }
+      ]
+    }
+  ]
+}

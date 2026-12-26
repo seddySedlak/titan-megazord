@@ -28,8 +28,11 @@ function followCursor(e) {
   const row = e.target.closest?.("[data-part]");
   if (row) showPhoto(row);
   else hidePhoto();
-  moveX(e.clientX + 40);
-  moveY(e.clientY - 150);
+  const size = 300;
+  const x = e.clientX + 40 + size > innerWidth ? e.clientX - 40 - size : e.clientX + 40;
+  const y = Math.min(Math.max(e.clientY - size / 2, 16), innerHeight - size - 16);
+  moveX(x);
+  moveY(y);
 }
 
 // fills the bottom sheet with a row and opens it

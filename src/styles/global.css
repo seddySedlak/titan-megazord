@@ -247,16 +247,54 @@ summary::-webkit-details-marker {
   display: none;
 }
 
-/* maruš peek: tab on the right edge */
-.peek {
-  transform: translateX(calc(100% - var(--peek-tab)));
-  transition: transform 0.24s ease-out;
+/* maruš peek: hidden tab that grows in near the right edge */
+.peek-tab {
+  transform: translateX(100%) scale(0.6);
+  transform-origin: right center;
+  opacity: 0;
+  transition:
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.5s ease;
 }
 
-.peek:hover,
-.peek:focus-within,
-.peek[data-open="true"] {
-  transform: translateX(0);
+.peek[data-near="true"] .peek-tab,
+.peek-tab:focus-visible {
+  transform: none;
+  opacity: 1;
+}
+
+.peek[data-open="true"] .peek-tab {
+  transform: translateX(100%);
+  opacity: 0;
+  transition-duration: 0.25s;
+}
+
+.peek-panel {
+  transform: translate(100%, -50%);
+  visibility: hidden;
+  transition:
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 0s linear 0.45s;
+}
+
+.peek[data-open="true"] .peek-panel {
+  transform: translate(0, -50%);
+  visibility: visible;
+  transition-delay: 0.1s, 0s;
+}
+
+/* touch screens have no hover, so a thin sliver stays visible */
+@media (hover: none) {
+  .peek-tab {
+    width: 8px;
+    height: 64px;
+    transform: none;
+    opacity: 1;
+  }
+
+  .peek-tab > * {
+    display: none;
+  }
 }
 
 /* floating hover photo on desktop */
@@ -278,7 +316,8 @@ summary::-webkit-details-marker {
   .theme-icon,
   .menu-icon span,
   details::details-content,
-  .peek,
+  .peek-tab,
+  .peek-panel,
   .hover-photo,
   dialog[open].sheet {
     transition: none;

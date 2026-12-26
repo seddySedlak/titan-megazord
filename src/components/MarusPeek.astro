@@ -1,24 +1,19 @@
 ---
-// maruš easter egg: small tab on the right edge, panel with the clip slides out on hover or tap
+// maruš easter egg: hidden tab that grows in near the right edge, opens a looping clip on click
 ---
 
-<div
-  data-peek
-  class="peek fixed right-0 bottom-[22%] z-40 flex items-center [--peek-tab:22px] lg:top-1/2 lg:bottom-auto lg:-translate-y-1/2 lg:[--peek-tab:40px]"
->
+<div data-peek class="peek fixed top-1/2 right-0 z-40 -translate-y-1/2">
   <button
     type="button"
     data-peek-toggle
     aria-expanded="false"
     aria-controls="marus-panel"
     aria-label="Peek at Maruš"
-    class="flex h-16 w-[22px] flex-col items-center justify-center gap-2 rounded-l-[10px] bg-inv text-inv-fg lg:h-[120px] lg:w-10"
+    class="peek-tab group flex h-[120px] w-10 items-center justify-center rounded-l-[10px] bg-inv text-inv-fg"
   >
-    <img src="/marus/marus-poster.jpg" alt="" width="28" height="28" class="hidden size-7 rounded-[4px] object-cover lg:block" />
-    <span class="label hidden rotate-[-90deg] py-2 lg:block">psst</span>
-    <span class="block h-8 w-1 rounded bg-inv-fg/40 lg:hidden"></span>
+    <span class="label rotate-[-90deg] opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100">secret</span>
   </button>
-  <div id="marus-panel" class="flex w-[280px] flex-col gap-3 bg-inv p-3 text-inv-fg">
+  <div id="marus-panel" class="peek-panel absolute top-1/2 right-0 w-[min(320px,80vw)] rounded-l-[10px] bg-inv p-2">
     <video
       data-peek-video
       muted
@@ -28,12 +23,11 @@
       poster="/marus/marus-poster.jpg"
       width="480"
       height="270"
-      class="aspect-video w-full rounded-[6px] object-cover"
+      aria-label="Maruš"
+      class="block aspect-video w-full rounded-[6px] object-cover"
     >
       <source src="/marus/marus.webm" type="video/webm" />
       <source src="/marus/marus.mp4" type="video/mp4" />
     </video>
-    <span class="display text-2xl">You found Maruš.</span>
-    <span class="label leading-relaxed text-inv-muted">Move away and she goes back to sleep.</span>
   </div>
 </div>

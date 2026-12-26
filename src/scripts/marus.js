@@ -1,21 +1,37 @@
-// maruš peek: plays the clip while the tab is open
+// maruš peek: tab grows in when the cursor nears the right edge, click opens the looping clip
 const peek = document.querySelector("[data-peek]");
 const toggle = peek?.querySelector("[data-peek-toggle]");
 const video = peek?.querySelector("[data-peek-video]");
-const calm = matchMedia("(prefers-reduced-motion: reduce)");
+const EDGE = 80;
 
-// opens or closes the tab and plays or pauses the clip
+// shows or hides the small tab
+function setNear(near) {
+  peek.dataset.near = String(near);
+}
+
+// opens or closes the clip panel
 function setOpen(open) {
   peek.dataset.open = String(open);
   toggle.setAttribute("aria-expanded", String(open));
-  if (open && !calm.matches) video.play().catch(() => {});
-  else video.pause();
+  if (open) {
+    video.currentTime = 0;
+    video.play().catch(() => {});
+  } else {
+    video.pause();
+    setNear(false);
+  }
 }
 
 if (peek) {
-  peek.addEventListener("mouseenter", () => setOpen(true));
-  peek.addEventListener("mouseleave", () => setOpen(false));
-  toggle.addEventListener("click", () => setOpen(peek.dataset.open !== "true"));
+  document.addEventListener("mousemove", (e) => {
+    if (peek.dataset.open === "true") return;
+    setNear(e.clientX > innerWidth - EDGE || toggle.matches(":hover"));
+  });
+  document.documentElement.addEventListener("mouseleave", () => peek.dataset.open !== "true" && setNear(false));
+  toggle.addEventListener("focus", () => setNear(true));
+  toggle.addEventListener("blur", () => peek.dataset.open !== "true" && setNear(false));
+  toggle.addEventListener("click", (e) => (e.stopPropagation(), setOpen(true)));
+  peek.querySelector(".peek-panel").addEventListener("click", () => setOpen(false));
   document.addEventListener("click", (e) => !peek.contains(e.target) && peek.dataset.open === "true" && setOpen(false));
-  document.addEventListener("keydown", (e) => e.key === "Escape" && setOpen(false));
+  document.addEventListener("keydown", (e) => e.key === "Escape" && peek.dataset.open === "true" && setOpen(false));
 }

@@ -1,0 +1,90 @@
+---
+// homepage: headline, totals and index of members
+import Layout from "../layouts/Layout.astro";
+import Navbar from "../components/Navbar.astro";
+import Footer from "../components/Footer.astro";
+import Icon from "../components/Icon.astro";
+import { Image } from "astro:assets";
+import { getMembers, formatPrice, sumItems, countItems, currentPc, shortPart, productImage, pad } from "../lib/data.js";
+
+const members = await getMembers();
+const allItems = members.reduce((n, m) => n + countItems(m), 0);
+const rigsTotal = members.reduce((n, m) => n + sumItems(currentPc(m).items), 0);
+const stats = [
+  { value: String(allItems), label: "Items listed" },
+  { value: String(members.length), label: "Setups" },
+  { value: formatPrice(rigsTotal), label: "On current rigs" },
+];
+---
+
+<Layout
+  title="Titan Megazord · Two cousins. Two setups."
+  description="Every PC part, peripheral and gadget SeddY and TheNemessiS own, with what each one cost."
+>
+  <div id="top">
+    <Navbar />
+
+    <main>
+      <section data-hero class="sticky top-0 z-0 px-5 pt-7 pb-10 lg:px-16 lg:pt-12 lg:pb-16">
+        <div class="label hidden justify-between text-muted lg:flex">
+          <span>(Hardware inventory)</span>
+          <span>PCs / Peripherals / Daily tech / What we paid</span>
+          <span>Two cousins</span>
+        </div>
+        <h1 class="display mt-4 lg:mt-6">
+          <span data-fit class="block whitespace-nowrap text-[24vw]">Two cousins.</span>
+          <span data-fit class="block whitespace-nowrap text-[24vw]">Two setups.</span>
+        </h1>
+        <dl class="mt-8 grid gap-6 lg:mt-12 lg:grid-cols-3 lg:gap-12">
+          {stats.map((s) => (
+            <div class="flex flex-col-reverse gap-1">
+              <dt class="label text-muted">({s.label})</dt>
+              <dd class="display whitespace-nowrap text-5xl lg:text-[88px]">{s.value}</dd>
+            </div>
+          ))}
+        </dl>
+        <div data-hero-dim class="pointer-events-none absolute inset-0 bg-black opacity-0"></div>
+      </section>
+
+      <div data-sections class="slide-over relative z-10 bg-bg px-5 pt-10 pb-16 lg:px-16 lg:pt-20 lg:pb-28">
+        <div class="label flex justify-between pb-4 text-muted">
+          <span>(Members)</span>
+          <span>{pad(1)} / {pad(members.length)}</span>
+        </div>
+        <ul class="border-b border-fg">
+          {members.map((m, i) => (
+            <li class="accent-scope" style={`--a-light:${m.accent};--a-dark:${m.accentDark}`}>
+              <a
+                href={`/${m.slug}`}
+                class="group grid grid-cols-[1.25rem_1fr_auto] items-center gap-3 border-t border-fg px-0 py-5 transition-colors hover:bg-accent hover:text-white lg:grid-cols-[2rem_1fr_auto_auto] lg:gap-8 lg:px-6 lg:py-7"
+              >
+                <span class="label">{pad(i + 1)}</span>
+                <span class="flex flex-col gap-2">
+                  <span class="display text-6xl lg:text-[140px]">{m.handle}</span>
+                  <span class="label opacity-80">
+                    {shortPart(m, "CPU")} / {shortPart(m, "GPU")} / {formatPrice(sumItems(currentPc(m).items))}
+                  </span>
+                </span>
+                <span class="hidden gap-1.5 lg:flex">
+                  {currentPc(m).items.slice(0, 4).map((item) => (
+                    <span class="grid size-[72px] place-items-center bg-white p-1.5">
+                      <Image src={productImage(item)} alt="" width={144} class="max-h-full w-auto object-contain" />
+                    </span>
+                  ))}
+                </span>
+                <Icon name="arrow" size={36} />
+              </a>
+            </li>
+          ))}
+        </ul>
+        <div data-sections-dim class="pointer-events-none absolute inset-0 bg-black opacity-0"></div>
+      </div>
+    </main>
+
+    <Footer />
+  </div>
+</Layout>
+
+<script>
+  import "../scripts/scroll.js";
+</script>

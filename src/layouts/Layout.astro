@@ -45,7 +45,11 @@ const ogUrl = new URL(ogImage, Astro.site);
         var dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
         if (dark) document.documentElement.classList.add("dark");
       })();
+
+      // always open pages at the top, the pinned scroll effects break on a restored position
+      if ("scrollRestoration" in history) history.scrollRestoration = "manual";
     </script>
+    <noscript><style>[data-fit] { visibility: visible !important; }</style></noscript>
   </head>
   <body class="bg-bg text-fg antialiased">
     <slot />

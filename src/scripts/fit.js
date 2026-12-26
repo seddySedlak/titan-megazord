@@ -7,6 +7,7 @@ function fit(el) {
   const available = el.parentElement.clientWidth - parseFloat(getComputedStyle(el.parentElement).paddingLeft) - parseFloat(getComputedStyle(el.parentElement).paddingRight);
   const size = parseFloat(getComputedStyle(el).fontSize);
   el.style.fontSize = (size * available) / el.scrollWidth + "px";
+  el.dataset.fitted = "";
 }
 
 // fits all marked elements

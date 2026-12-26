@@ -1,0 +1,60 @@
+---
+// base layout: head with meta, og, noindex, fonts, theme and global parts
+import { Font } from "astro:assets";
+import "../styles/global.css";
+import MarusPeek from "../components/MarusPeek.astro";
+
+const { title, description, ogImage = "/og/home.png" } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const ogUrl = new URL(ogImage, Astro.site);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#e3e4de" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#10100e" media="(prefers-color-scheme: dark)" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Titan Megazord" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogUrl} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogUrl} />
+
+    <Font cssVariable="--font-big-shoulders" preload />
+    <Font cssVariable="--font-space-mono" />
+
+    <script is:inline>
+      // applies saved or system theme before first paint
+      (function () {
+        var saved = localStorage.getItem("theme");
+        var dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+        if (dark) document.documentElement.classList.add("dark");
+      })();
+    </script>
+  </head>
+  <body class="bg-bg text-fg antialiased">
+    <slot />
+    <MarusPeek />
+    <script>
+      import "../scripts/theme.js";
+      import "../scripts/menu.js";
+      import "../scripts/fit.js";
+      import "../scripts/marus.js";
+    </script>
+  </body>
+</html>

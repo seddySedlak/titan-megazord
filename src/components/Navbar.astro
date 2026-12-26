@@ -20,7 +20,7 @@ const menuLinks = [
         aria-label="Invert colours"
         class="grid size-10 place-items-center rounded-[5px] bg-chip text-chip-fg transition-colors hover:bg-fg hover:text-bg"
       >
-        <Icon name="invert" />
+        <Icon name="invert" class="theme-icon" />
       </button>
       <ul class="hidden items-center gap-6 lg:flex">
         {members.map((m) => (
@@ -56,7 +56,7 @@ const menuLinks = [
         aria-haspopup="dialog"
         class="grid size-10 place-items-center rounded-[5px] bg-chip text-chip-fg transition-colors hover:bg-fg hover:text-bg lg:hidden"
       >
-        <Icon name="menu" />
+        <span class="menu-icon" aria-hidden="true"><span></span><span></span></span>
       </button>
     </div>
   </nav>
@@ -71,7 +71,7 @@ const menuLinks = [
         aria-label="Invert colours"
         class="grid size-10 place-items-center rounded-[5px] bg-chip text-chip-fg transition-colors hover:bg-fg hover:text-bg"
       >
-        <Icon name="invert" />
+        <Icon name="invert" class="theme-icon" />
       </button>
       <a href="/" class="display text-xl tracking-[0.03em]">Titan Megazord</a>
       <button
@@ -80,7 +80,7 @@ const menuLinks = [
         aria-label="Close menu"
         class="grid size-10 place-items-center justify-self-end rounded-[5px] bg-soft text-fg transition-colors hover:bg-fg hover:text-bg"
       >
-        <Icon name="close" />
+        <span data-menu-icon class="menu-icon" aria-hidden="true"><span></span><span></span></span>
       </button>
     </div>
 
@@ -95,7 +95,7 @@ const menuLinks = [
       ))}
     </ul>
 
-    <p class="label mt-auto leading-relaxed">
+    <p data-menu-fade class="label mt-auto leading-relaxed">
       <span class="text-muted">(Titan Megazord)</span><br />Two cousins. Two setups.
     </p>
   </div>

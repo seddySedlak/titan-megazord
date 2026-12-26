@@ -1,0 +1,199 @@
+/* global styles, design tokens, grain and small component rules */
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --c-bg: #e3e4de;
+  --c-fg: #0b0b09;
+  --c-muted: #6f706b;
+  --c-line: #cccdc8;
+  --c-chip: #383934;
+  --c-chip-fg: #e3e4de;
+  --c-soft: #c3c4c0;
+  --c-inv: #0b0b09;
+  --c-inv-fg: #e3e4de;
+  --c-inv-muted: #8a8b86;
+}
+
+.dark {
+  --c-bg: #10100e;
+  --c-fg: #e6e7e2;
+  --c-muted: #868684;
+  --c-line: #2a2a27;
+  --c-chip: #383934;
+  --c-chip-fg: #e6e7e2;
+  --c-soft: #262624;
+  --c-inv: #e3e4de;
+  --c-inv-fg: #0b0b09;
+  --c-inv-muted: #6f706b;
+}
+
+.accent-scope {
+  --accent: var(--a-light);
+}
+
+.dark .accent-scope {
+  --accent: var(--a-dark);
+}
+
+@theme inline {
+  --color-bg: var(--c-bg);
+  --color-fg: var(--c-fg);
+  --color-muted: var(--c-muted);
+  --color-line: var(--c-line);
+  --color-chip: var(--c-chip);
+  --color-chip-fg: var(--c-chip-fg);
+  --color-soft: var(--c-soft);
+  --color-inv: var(--c-inv);
+  --color-inv-fg: var(--c-inv-fg);
+  --color-inv-muted: var(--c-inv-muted);
+  --color-accent: var(--accent);
+  --font-display: var(--font-big-shoulders), Impact, sans-serif;
+  --font-mono: var(--font-space-mono), monospace;
+}
+
+@layer base {
+  html {
+    background: var(--c-bg);
+    color: var(--c-fg);
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    font-family: var(--font-mono);
+    min-height: 100dvh;
+  }
+
+  ::selection {
+    background: var(--c-fg);
+    color: var(--c-bg);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--c-fg);
+    outline-offset: 3px;
+  }
+}
+
+/* grain over the whole page */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.09;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.2 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.dark body::after {
+  mix-blend-mode: screen;
+  opacity: 0.05;
+  filter: invert(1);
+}
+
+/* display headings */
+.display {
+  font-family: var(--font-display);
+  font-weight: 900;
+  text-transform: uppercase;
+  line-height: 0.88;
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* full-screen dialogs (mobile menu) and bottom sheet */
+dialog {
+  color: inherit;
+}
+
+dialog.menu {
+  margin: 0;
+  width: 100%;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  background: var(--c-bg);
+}
+
+dialog.sheet {
+  margin: auto 0 0;
+  width: 100%;
+  max-width: none;
+  background: var(--c-bg);
+  border-radius: 20px 20px 0 0;
+}
+
+dialog.sheet::backdrop {
+  background: rgb(11 11 9 / 0.45);
+}
+
+dialog[open].sheet {
+  animation: sheet-in 0.22s ease-out;
+}
+
+@keyframes sheet-in {
+  from {
+    transform: translateY(100%);
+  }
+}
+
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+
+body:has(dialog[open]) .peek {
+  display: none;
+}
+
+/* accordion marker */
+summary {
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+/* maruš peek: tab on the right edge */
+.peek {
+  transform: translateX(calc(100% - var(--peek-tab)));
+  transition: transform 0.24s ease-out;
+}
+
+.peek:hover,
+.peek:focus-within,
+.peek[data-open="true"] {
+  transform: translateX(0);
+}
+
+/* floating hover photo on desktop */
+.hover-photo {
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+
+.hover-photo[data-show="true"] {
+  opacity: 1;
+}
+
+/* sections slide over the pinned hero */
+.slide-over {
+  box-shadow: 0 -16px 40px rgb(0 0 0 / 0.12);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .peek,
+  .hover-photo,
+  dialog[open].sheet {
+    transition: none;
+    animation: none;
+  }
+}

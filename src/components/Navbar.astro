@@ -11,14 +11,14 @@ const menuLinks = [
 ];
 ---
 
-<header class="relative z-30 px-5 pt-4 lg:px-16 lg:pt-5">
+<header class="px-5 pt-4 lg:px-16 lg:pt-5">
   <nav class="grid grid-cols-[1fr_auto_1fr] items-center gap-6" aria-label="Main">
     <div class="flex items-center gap-6">
       <button
         type="button"
         data-theme-toggle
         aria-label="Invert colours"
-        class="grid size-10 place-items-center rounded-[5px] bg-chip text-chip-fg"
+        class="grid size-10 place-items-center rounded-[5px] bg-chip text-chip-fg transition-colors hover:bg-fg hover:text-bg"
       >
         <Icon name="invert" />
       </button>
@@ -54,7 +54,7 @@ const menuLinks = [
         data-menu-open
         aria-label="Open menu"
         aria-haspopup="dialog"
-        class="grid size-10 place-items-center rounded-[5px] bg-chip text-chip-fg lg:hidden"
+        class="grid size-10 place-items-center rounded-[5px] bg-chip text-chip-fg transition-colors hover:bg-fg hover:text-bg lg:hidden"
       >
         <Icon name="menu" />
       </button>
@@ -69,7 +69,7 @@ const menuLinks = [
         type="button"
         data-theme-toggle
         aria-label="Invert colours"
-        class="grid size-10 place-items-center rounded-[5px] bg-chip text-chip-fg"
+        class="grid size-10 place-items-center rounded-[5px] bg-chip text-chip-fg transition-colors hover:bg-fg hover:text-bg"
       >
         <Icon name="invert" />
       </button>
@@ -78,7 +78,7 @@ const menuLinks = [
         type="button"
         data-menu-close
         aria-label="Close menu"
-        class="grid size-10 place-items-center justify-self-end rounded-[5px] bg-soft text-fg"
+        class="grid size-10 place-items-center justify-self-end rounded-[5px] bg-soft text-fg transition-colors hover:bg-fg hover:text-bg"
       >
         <Icon name="close" />
       </button>

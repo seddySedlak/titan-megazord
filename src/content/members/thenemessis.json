@@ -176,10 +176,10 @@
         },
         {
           "type": "Keyboard",
-          "name": "Razer Ornata Chroma US",
-          "price": 2399,
-          "image": "thenemessis/accessories-02-razer-ornata-chroma-us.webp",
-          "link": "https://www.alza.cz/razer-ornata-chroma-d4460823.htm"
+          "name": "Dark Project ALU87B Bushido",
+          "price": 1790,
+          "image": "thenemessis/accessories-02-dark-project-alu87b-bushido.webp",
+          "link": "https://darkproject.eu/product/Bushido"
         },
         {
           "type": "Microphone",
@@ -197,10 +197,10 @@
         },
         {
           "type": "Mousepad",
-          "name": "OZONE Ground Level EVO Game Pad",
-          "price": 999,
-          "image": "thenemessis/accessories-05-ozone-ground-level-evo-game-pad.webp",
-          "link": "https://www.alza.cz/ozone-ground-level-evo-game-pad-d4329436.htm?ccname=Alza-PC+dopl%C5%88ky-My%C5%A1i-P%C5%99%C3%ADslu%C5%A1enstv%C3%AD"
+          "name": "ASUS ROG Sheath II XXL",
+          "price": 1099,
+          "image": "thenemessis/accessories-05-asus-rog-sheath-ii-xxl.webp",
+          "link": "https://www.alza.cz/asus-rog-sheath-ii-xxl-d12993131.htm"
         },
         {
           "type": "Monitor",
@@ -295,10 +295,10 @@
         },
         {
           "type": "Earbuds",
-          "name": "Apple AirPods 3. gen (without MagSafe)",
-          "price": 4199,
-          "image": "thenemessis/daily-tech-11-apple-airpods-3-gen-without-magsafe.webp",
-          "link": "https://www.iwant.cz/Apple-AirPods-bezdratova-sluchatka-s-Lightning-nabijecim-pouzdrem-2021-bila-p112819"
+          "name": "Apple AirPods 5 (wireless charging case)",
+          "price": 3990,
+          "image": "thenemessis/daily-tech-11-apple-airpods-5-wireless-charging-case.webp",
+          "link": "https://www.alza.cz/apple-airpods-5-s-bezdratovym-nabijecim-pouzdrem-d13543438.htm"
         },
         {
           "type": "Smart lamp",
@@ -313,6 +313,13 @@
           "price": 7790,
           "image": "thenemessis/daily-tech-13-samsung-sl-m2875nd.webp",
           "link": "https://www.alza.cz/samsung-sl-m2875nd-bila-d441302.htm"
+        },
+        {
+          "type": "Wireless charger",
+          "name": "Kuxiu X40 Turbo 3-in-1 MagSafe Stand",
+          "price": 2199,
+          "image": "thenemessis/daily-tech-14-kuxiu-x40-turbo-3-in-1-magsafe-stand.webp",
+          "link": "https://www.alza.cz/kuxiu-x40-turbo-qi2-2-certified-25w-3-in-1-magsafe-foldable-wireless-charging-stand-gray-d13373172.htm"
         }
       ]
     }

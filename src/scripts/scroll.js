@@ -12,7 +12,7 @@ const mm = gsap.matchMedia();
 
 // keeps the content stuck with its bottom at the bottom of the screen, so the footer can cover it
 function stickBottom() {
-  sections.style.top = Math.min(0, innerHeight - sections.offsetHeight) + "px";
+  sections.style.top = innerHeight - sections.offsetHeight + "px";
   ScrollTrigger.refresh();
 }
 
